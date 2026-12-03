@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+
+# generated wordlists / scraped data
+out*.txt
+wordlist*.txt
+output/
